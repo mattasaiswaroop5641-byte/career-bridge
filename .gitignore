@@ -1,0 +1,9 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local scratch screenshots at workspace root
+1706603687211.png

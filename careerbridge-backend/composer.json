@@ -1,0 +1,28 @@
+{
+    "name": "careerbridge/backend",
+    "description": "CareerBridge Mini Job Portal - PHP 8.2+ REST API & MySQL 8 Backend",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-fileinfo": "*",
+        "ext-mbstring": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "CareerBridge\\Controllers\\": "api/v1/controllers/",
+            "CareerBridge\\Middleware\\": "api/v1/middleware/",
+            "CareerBridge\\Services\\": "api/v1/services/",
+            "CareerBridge\\Validators\\": "api/v1/validators/",
+            "CareerBridge\\Responses\\": "api/v1/responses/",
+            "CareerBridge\\Routes\\": "api/v1/routes/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

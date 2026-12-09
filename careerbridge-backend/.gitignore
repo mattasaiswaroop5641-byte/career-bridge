@@ -1,0 +1,27 @@
+# Environment & secret configs
+.env
+config/database.php
+config/api_config.php
+
+# Composer dependencies
+/vendor/
+
+# Runtime logs & private resume uploads
+storage/logs/*.log
+storage/logs/*.json
+storage/resumes/*
+!storage/resumes/.gitkeep
+!storage/resumes/.htaccess
+!storage/logs/.gitkeep
+
+# Local unstructured uploads & achievements
+unstructured db/achievements/*
+unstructured db/resume/*
+!unstructured db/achievements/.gitkeep
+!unstructured db/resume/.gitkeep
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

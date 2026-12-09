@@ -1,0 +1,20 @@
+# CareerBridge Backend - Root Apache Rules
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Pass Authorization header if ever needed
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Route all /api/v1/* requests through the v1 front controller
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^api/v1/(.*)$ api/v1/index.php [QSA,L]
+</IfModule>
+
+# Block access to hidden files and sensitive metadata
+<FilesMatch "^\.|composer\.(json|lock)$|README\.md$">
+    Require all denied
+</FilesMatch>
